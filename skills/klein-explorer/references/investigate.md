@@ -9,7 +9,7 @@
 
 ## Evidence handling
 
-1. Define concrete acceptance checks for each material candidate *before* collecting ranking data. For an API: endpoint exists, access requirements, free vs trial, current quota, permitted uses, and live operation (if actually tested). For a business opportunity: demonstrated pain, existing substitutes, willingness to pay, feasible acquisition, costs, and regulatory blockers. Domain-specific checks should be realistic for desk research.
+1. Define concrete acceptance checks for each material candidate *before* collecting ranking data. For an API: endpoint exists, access requirements, free vs trial, current quota, permitted uses, and live operation (if actually tested). For a business opportunity: demonstrated pain, existing substitutes, willingness to pay, feasible acquisition, costs, and regulatory blockers. Domain-specific checks should be realistic for desk research. Predefine what would change the decision. If new constraints force a criteria change, record why and apply the revision to every candidate.
 2. Prefer original documents, direct implementation evidence, first-party APIs/statistics, peer-reviewed methods, product terms or observed behavior. User reports and community accounts are leads and situated experiences; avoid unwarranted population extrapolation.
 3. Track `claim_id → source_URL/document → exact support → accessed or publication date → confidence + caveats`. Open/fetch the source when the claim matters. Cite the content actually observed, not source title alone.
 4. Identify **source independence**: copied press releases, SEO reposts and syndications form one evidence lineage even with many URLs. Search for disinterested corroboration and negative evidence when decision-stakes warrant it.

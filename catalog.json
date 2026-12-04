@@ -107,9 +107,9 @@
     {
       "id": "klein-explorer",
       "name": "klein-explorer",
-      "description": "Use when the user asks Klein Explorer to research, brainstorm, map an unfamiliar domain, discover overlooked opportunities, compare alternatives, or devise a strategy without relying solely on the user's initial framing.",
+      "description": "Proactively use for open-ended discovery, unfamiliar domains, opportunity exploration, strategic ideation, and consequential concept or plan reviews, especially when assumptions accumulate, alternatives narrow, or decisions approach. No explicit mention required. Skip routine factual questions and well-defined execution tasks without material uncertainty.",
       "entrypoint": "skills/klein-explorer/SKILL.md",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "research",
       "tags": [
         "research",

@@ -1,6 +1,6 @@
 # QUALITY GATES — prevent plausible premature closure
 
-The gates below are *self-audit prompts*, not enforceable runtime rules. Passing one does not imply full internet coverage or independent scientific validation. Use proportional standards: brief facts should not trigger large research programs; high-stakes strategy deserves stronger scrutiny.
+Use these prompts selectively when broader discovery or a consequential review warrants them. The core's single pivotal check is sufficient for Compact work. Gate answers do not establish global coverage, isolation, or empirical validation.
 
 ## G0 — framing integrity
 
@@ -38,6 +38,10 @@ The gates below are *self-audit prompts*, not enforceable runtime rules. Passing
 - Are claims of uniqueness, market absence, revenue, adoption, API freebies or feasibility appropriately qualified?
 - Does each important hypothesis have an inexpensive next falsification test?
 - Does reporting clearly separate **verified result**, **promising conjecture**, and **uninvestigated space**?
+
+## Bound effort and hand back
+
+Start with one useful check. Broaden only when unresolved uncertainty can change the decision. In Standard work, default to one targeted re-exploration when counterevidence or a verified surprise opens a material gap. Use Extended for another bounded pass only with a concrete question, an affordable path, and a likely decision impact. Honor explicit time, cost, and tool limits. Repeated hits or restatements are a signal to change lenses or stop. After a useful qualified or partial result, return to the primary workflow. Reopen only on material new evidence, changed stakes, or a new request.
 
 ## Stop conditions
 
