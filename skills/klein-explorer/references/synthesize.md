@@ -14,10 +14,12 @@ Rank options only after significant lanes and critical claims have been investig
 6. Expose researched lanes, uninvestigated lanes, source dates, conflicts, and reasons to stop. If tool access was limited, say what that prevents concluding.
 7. Include suggested next actions in priority order; distinguish things Klein can do with present tools from human-only field research.
 
-## Reporting modes
+## Reporting depth
 
-- **Quick:** direct answer + key limitations.
+- **Compact:** direct answer + key limitations.
 - **Standard:** discovery map + validated candidates + strong unknowns + counterevidence + test plan.
-- **Deep:** discovery/claim ledger + cross-source comparison + caveats + prioritization + handoff summary if continuation is requested.
+- **Extended:** discovery/claim ledger + cross-source comparison + caveats + prioritization + handoff summary if continuation is requested.
 
 Never assert a market is empty merely because a search found no competitors; never treat qualitative anecdotes as market size; never equate citations with validation. Avoid filler, inflated certainty, or fake numerical completeness.
+
+When novelty matters, state the scope of any priority claim and how local constraints affect execution. Apply the same user-centered criteria to novel, established, and status-quo options.

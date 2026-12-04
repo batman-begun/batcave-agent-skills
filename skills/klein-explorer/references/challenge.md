@@ -1,30 +1,16 @@
-# CHALLENGE protocol — independent-angle red team
+# Step-back and counterevidence
 
-## Aim
+Use this when commitment is approaching or a load-bearing assumption is gaining influence faster than support. Prefer a small intervention while the decision is still reversible.
 
-Detect false completeness, framing traps, self-confirming queries, weak evidence and attractive-but-unfalsifiable opportunities. This is a procedural audit by the same model, **not an independent agent**, so disclose this limitation when material.
+## Concept and reality passes
 
-## Run a fresh challenge
+1. **Concept.** Record the leading proposal, the decision it informs, and the few assumptions that would cause it to fail. Quarantine these assumptions from observed facts. If context was compressed, recover only what accessible evidence supports and mark lost decisions or sources.
+2. **Reality.** Rebuild the brief from the original objective and user constraints. Before new retrieval, freeze decision criteria and record what would change the answer. If genuinely new constraints force a change, explain the change and reapply criteria to all candidates. From the brief, derive a credible alternative or null explanation before comparing it with the proposal. Use another stakeholder, the perspective of a third-party project, a different unit of analysis, or a source population outside the proposal's vocabulary.
+3. **Ground.** Seek an observation capable of disconfirming the leading claim or its strongest rival. Prefer direct tests, original records, observed workarounds, prior failures, and independent corroboration. Duplicates, shared upstream data, and shared incentives can create apparent consensus. With no available external evidence, compare against supplied artifacts or checkable reasoning and leave empirical claims conditional.
+4. **Reconcile.** Apply the frozen criteria to both passes. Record decisive evidence, contradictions, and any resulting change to the candidate or claim status. Agreement or stronger rhetoric alone changes nothing. Keep the concept if the check supports it. Choose the smallest useful correction, follow-up test, or qualified conclusion.
 
-Before final recommendations, temporarily ignore the current shortlist's entity names and the user's examples. Reconstruct the problem from:
+These are sequential passes in the same context unless the runtime actually supplies isolated review. A different persona, another answer in the same chat, or a search query is not an independent reviewer. If using an authorized fresh reviewer, pass the sanitized objective, constraints, evidence allowed for the task, and criteria without the proposal or prior consensus. Get the review before comparing. Distinguish context isolation from model diversity and inspect reviewer claims before relying on them.
 
-1. A different stakeholder (buyer, employee, regulator, competitor, supply chain, non-user).
-2. An alternate unit of analysis (job-to-be-done vs industry, cost driver vs product, end user vs buyer, geographic peer market vs domestic incumbents).
-3. A different source population (original reports, forums, academic papers, developer issue trackers, official data, failed-company postmortems).
-4. The strongest contrary model: *What observation would make our leading explanation wrong? What known substitute or trade-off removes the opportunity?*
+## Check for missing alternatives
 
-Choose the appropriate subset for narrow tasks; in high-uncertainty open exploration, test multiple **orthogonal** angles with actual retrieval when available. A purely introspective critique does not substitute for counter-search.
-
-## Blind-spot audit questions
-
-- Which sectors, countries, languages, price tiers, stakeholders, or source classes were not sampled?
-- Did exploration prematurely collapse onto well-indexed/popular incumbents?
-- Did all sources repeat the same upstream reporting?
-- Are there invisible incumbents, manual substitutes, unpaid solutions or regulation that undermine 'white space'?
-- Are the top ideas genuinely evidenced, merely plausible, or interesting speculative combinations?
-- Were material assertions made solely from titles/snippets instead of retrieved evidence?
-- Did any critique produce a new category that justifies RE-EXPLORE?
-
-## Handling defects
-
-Assign each gap `material` / `minor`; select **re-explore**, **downgrade claim**, **test later**, or **stop with partial status**. Reopen research for material gaps within budget; if budget is depleted, report the limitation visibly rather than burying it. Do not invent a percentage 'coverage score'.
+Look for overlooked stakeholders, languages, regions, prices, non-users, offline incumbents, manual substitutes, and implementation failures when they could affect the decision. Reopen a lane only if it could materially change the answer within budget. Otherwise downgrade the claim or offer one discriminating test and exit.

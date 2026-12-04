@@ -25,3 +25,7 @@ Create a *search space*, not a polished answer too early. Treat user examples as
 - **API hunt:** model-first, provider-first, aggregator-first, community-hosted, geographic/language variation, pricing mechanisms, documented endpoints, alternative architectures.
 - **Unknown startup domain:** operational waste, recurring pain, regulation, labor/workarounds, imported models, technical discontinuity, nonconsumption, failures, underserved actors.
 - **Scientific discovery:** alternative theories, contradictory experiments, nearby disciplines, measurement methods, publication bias, untested boundary conditions.
+
+## Novelty and local fit
+
+Compare the same problem, customer, mechanism, and operating conditions before calling two ideas equivalent. Search underlying jobs and substitutes using relevant local-language terms, regions, and adjacent categories. Record where and when you looked. Report global precedent separately from local adoption and value. Test whether local distribution, integrations, affordability, payment habits, trust, language, regulation, or offline workflows change feasibility. Compare adoption, adaptation, a familiar local solution, current workarounds, and doing nothing where they are credible. A global precedent can reduce feasibility uncertainty or reveal failure modes. Novelty alone earns no preference unless originality is a user requirement or a testable advantage.
