@@ -2,7 +2,7 @@
 name: universal-project-repository
 description: Set up, resume, audit or hand off durable human–AI projects across software, fiction, comics, research, philosophy, business and mixed domains. Use for new project repositories, substantial checkpoints, canon or specification updates, repository adoption, public project entrypoints and independent review packets. Skip routine edits and one-off chats unless they affect a durable project record.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   architecture: "UPR/1"
 ---
 # Universal Project Repository (UPR)
@@ -21,6 +21,8 @@ Use lite for small, low-risk work. Choose standard directly for public or multi-
 ## Help readers start
 
 Make the root README a short entrypoint for its intended readers: purpose, current stage, first thing to read or try, and links to the authoritative project records. For a public-facing repo, feature a representative example when an approved result is ready. Choose the evidence format by domain. Link from the example to its exact source revision or versioned input, its checks and how to reproduce or challenge it. Use the README for short examples and a separate page for a case that needs more space. Follow [the README and showcase pass](references/workflows.md#readme-and-showcase-pass).
+
+When creating a GitHub repo with authorization, prepare About and Topics with the root README. Follow [GitHub repository discovery](references/workflows.md#github-repository-discovery) to apply and verify the remote settings within scope.
 
 ## The eight roles (each needs one discoverable home)
 1. INTENT: why, owner, scope, success/stop criteria; raw story vs approved intent.
