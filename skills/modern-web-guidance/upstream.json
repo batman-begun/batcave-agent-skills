@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/GoogleChrome/modern-web-guidance",
+  "commit": "583b65a74d801452949eee62242c1e432b804b1e",
+  "version": "1.0.4",
+  "guides": 215,
+  "license": "Apache-2.0"
+}

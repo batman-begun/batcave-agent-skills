@@ -4,4 +4,4 @@ Approved skills are available on `main`. [catalog.json](../catalog.json) is the 
 
 GitHub Actions checks catalog consistency and runs the registry tests. Check individual skill documentation for runtime requirements and verification limits.
 
-Future additions go through scope, privacy and rights review. The registry and the identified contributions in each currently published skill carry MIT terms. Third-party material and image sets follow their documented scope in the README and package notices.
+Future additions go through scope, privacy and rights review. See [distribution](../docs/registry.md) for package verification and [README](../README.md) for per-package license exceptions including Apache-2.0.
