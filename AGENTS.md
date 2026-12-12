@@ -2,6 +2,8 @@
 
 For consumption, start with [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md). Pin a trusted registry commit and use its matching catalog, files and helper. Keep installation scoped and report read-only use explicitly.
 
+For web tasks, [route by outcome](skills/batcave-skill-manager/SKILL.md#route-before-loading-skills) before loading packages. Keep audit phases read-only.
+
 ## Registry maintenance
 
 Read in order: `README.md` → `PROJECT.json` → `state/STATUS.md` → `knowledge/CONSTRAINTS.md`. For skill discovery, read [catalog.json](catalog.json) on `main` and load only the selected entrypoint and its supporting files. If the catalog cannot be fetched, the README lists direct skill entrypoints.
