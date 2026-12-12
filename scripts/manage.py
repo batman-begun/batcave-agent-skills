@@ -18,7 +18,25 @@ def check(folder, expected):
         raise ValueError(f'Unexpected contents: {folder}')
 
 
+def route(repo, task):
+    manager = 'batcave-skill-manager'
+    manage(repo, 'plan', manager)
+    routes = json.loads((repo / 'skills' / manager / 'routes.json').read_text())
+    if task not in routes:
+        raise ValueError('Choose a route from ' + ', '.join(routes))
+    rule = routes[task]
+    steps = []
+    for slug in rule['skills']:
+        entry = manage(repo, 'plan', slug)
+        steps.append({key: entry[key] for key in ('id', 'version', 'entrypoint', 'sha256')})
+    return dict(task=task, mode=rule['mode'], audit_only=rule['mode'] == 'audit', steps=steps)
+
+
 def manage(repo, action, slug, root=None, previous=None):
+    if action == 'route':
+        if root is not None or previous is not None:
+            raise ValueError('Routing accepts only a task ID')
+        return route(repo, slug)
     if not SLUG.fullmatch(slug):
         raise ValueError('Invalid ID')
     catalog = json.loads((repo / 'catalog.json').read_text())
@@ -88,8 +106,8 @@ def manage(repo, action, slug, root=None, previous=None):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('action', choices=['plan', 'verify', 'install', 'update', 'rollback'])
-    parser.add_argument('slug')
+    parser.add_argument('action', choices=['route', 'plan', 'verify', 'install', 'update', 'rollback'])
+    parser.add_argument('slug', help='task ID for route, skill ID otherwise')
     parser.add_argument('--root', type=Path)
     parser.add_argument('--previous')
     try:

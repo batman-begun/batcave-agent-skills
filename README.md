@@ -19,7 +19,7 @@ A shared, versioned skill registry for AI agents that design interfaces, turn im
 
 | Skill | Use it to | Example |
 | --- | --- | --- |
-| [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Choose a compatible install method, verify files and recover a previous version. | [Lifecycle](docs/registry.md) |
+| [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Route web tasks, verify installs and recover a previous version. | [Lifecycle](docs/registry.md) |
 | [Modern Web Guidance](skills/modern-web-guidance/SKILL.md) | Look up browser, accessibility and performance patterns offline. | [215 guides](skills/modern-web-guidance/INDEX.md) |
 | [FFmpeg Motion Director](skills/ffmpeg-motion-director/SKILL.md) | Turn a set of still images into 30-second clips and batched ZIPs with motion plans and render reports. | [FX showcase](docs/showcase/ffmpeg-motion-director/README.md) |
 | [Hallmark Web Design](skills/hallmark-web-design/SKILL.md) | Design or audit an interface and preserve working user journeys during a redesign. | [Before and after](docs/showcase/hallmark-web-design/README.md) |
@@ -35,6 +35,8 @@ A shared, versioned skill registry for AI agents that design interfaces, turn im
 Give an agent this instruction once per environment, substituting the desired task.
 
 > Read [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) at the approved registry commit. Select the skill for my task. Install within the authorized project scope if supported, verify activation and report the version. Otherwise use it read-only.
+
+For web tasks, ask the manager to [route by outcome](skills/batcave-skill-manager/SKILL.md#route-before-loading-skills). For example, `python3 -I scripts/manage.py route browser-fix` selects Modern Web Guidance alone. Use `ux-audit` for a read-only review by both skills.
 
 See [distribution and recovery](docs/registry.md) for pinning, local installs, updates and rollback.
 
