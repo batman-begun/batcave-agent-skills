@@ -2,6 +2,26 @@
   "schema": "batcave-skills/catalog/v1",
   "skills": [
     {
+      "id": "batcave-skill-manager",
+      "name": "batcave-skill-manager",
+      "description": "Discover, adapt, install, verify, update or roll back selected Batcave skills across agent runtimes, including read-only environments.",
+      "entrypoint": "skills/batcave-skill-manager/SKILL.md",
+      "version": "1.0.0",
+      "category": "operations",
+      "tags": [
+        "registry",
+        "discovery",
+        "installation",
+        "verification",
+        "rollback"
+      ],
+      "runtime_requirements": [
+        "read-markdown"
+      ],
+      "license": "MIT",
+      "sha256": "e0fe9822f3b56843e3dd4be6f3251019fd4702780c0cd8721402e3ade2310f19"
+    },
+    {
       "id": "coding-agents-collab-contributor",
       "name": "coding-agents-collab-contributor",
       "description": "Implement assigned tasks as a contributor in a multi-agent GitHub project. Read the handoff, work on an assigned branch, verify changes, record evidence, and open a PR for the project leader. Route merge and release to the leader.",
@@ -17,7 +37,8 @@
       "runtime_requirements": [
         "git-or-github-access"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "b2238cf199390e989281e21552d677d491314367376a3dceba97c876b5bebd57"
     },
     {
       "id": "coding-agents-collab-leader",
@@ -35,7 +56,8 @@
       "runtime_requirements": [
         "git-or-github-access"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "36744931eb01c40d4c201d48b1fa58727e3af37dc728dd2d1eb295a5955df85e"
     },
     {
       "id": "ffmpeg-motion-director",
@@ -59,7 +81,8 @@
         "opencv-python-headless",
         "image-inspection-for-agent-direction"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "ebd44cdda28b40e705bcf091ebfd650d7ea8c86c5a1583f3be2a07e7dbc2f9b7"
     },
     {
       "id": "hallmark-web-design",
@@ -79,7 +102,8 @@
         "optional:git-and-python3-for-bootstrap",
         "optional:node-and-chrome-for-upstream-browser-qa"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "0e212536d69487e2d16ef737d08527551e6ed93bdb1dcc03d1982b5ee428e2ef"
     },
     {
       "id": "hanyu-visual-lab",
@@ -102,7 +126,8 @@
         "optional:image-generation",
         "optional:pillow-for-art-sheet-slicing"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "5a4d384ac4ed81131a2e45414f7c3c9179998058ad553f9bdd89358e21326359"
     },
     {
       "id": "klein-explorer",
@@ -120,7 +145,29 @@
       "runtime_requirements": [
         "web-search-or-source-access-for-external-research"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "02a207ccccd235683c8c62dc4178670e9f89a59f90601ba014dd6a8c91acaa03"
+    },
+    {
+      "id": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "description": "Consult offline Modern Web Guidance for browser APIs, HTML, CSS, client JavaScript, responsive UI, accessibility, performance, compatibility and progressive enhancement.",
+      "entrypoint": "skills/modern-web-guidance/SKILL.md",
+      "version": "1.0.4+batcave.1",
+      "category": "web",
+      "tags": [
+        "frontend",
+        "html",
+        "css",
+        "javascript",
+        "accessibility",
+        "performance"
+      ],
+      "runtime_requirements": [
+        "read-markdown"
+      ],
+      "license": "Apache-2.0",
+      "sha256": "a665de65100b80358e289370e8c790b749cca38350a2182364aef7837f4dc089"
     },
     {
       "id": "universal-project-repository",
@@ -138,7 +185,8 @@
       "runtime_requirements": [
         "optional:python3-for-cli"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "429774a89ff4b7bc47cbaa2405e2a5124c90eca3e2cf83cfb046367304cca44b"
     },
     {
       "id": "wonderanime-gouache-grungecel-image",
@@ -159,7 +207,8 @@
         "optional:image-generation",
         "optional:image-editing-and-reference-input"
       ],
-      "license": "MIT"
+      "license": "MIT",
+      "sha256": "5398603e36d00988e63c915ddde5d7ea2c388bc51bd42fca17e5d6311528e79d"
     }
   ]
 }

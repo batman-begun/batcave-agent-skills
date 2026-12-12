@@ -5,6 +5,7 @@ For arbitrary YAML frontmatter, use a YAML parser with a tested migration.
 """
 from __future__ import annotations
 import json
+from integrity import digest
 import re
 from pathlib import Path
 
@@ -86,5 +87,6 @@ def build(root: Path) -> dict:
                 elif not isinstance(value, str) or not value:
                     raise RegistryError(f"{directory.name}: {key} must be nonempty string")
             entry.update(metadata)
+        entry["sha256"] = digest(directory)
         output.append(entry)
     return {'schema': 'batcave-skills/catalog/v1', 'skills': output}

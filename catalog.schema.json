@@ -16,6 +16,7 @@
           "description": {"type": "string"},
           "entrypoint": {"type": "string"},
           "version": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
           "category": {"type": "string"},
           "tags": {"type": "array", "items": {"type": "string"}},
           "runtime_requirements": {"type": "array", "items": {"type": "string"}},

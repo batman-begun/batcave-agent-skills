@@ -8,3 +8,5 @@
 **Build/deployment:** Static repo only; no live service or runtime endpoint.
 **Recovery:** Revert faulty commit/PR and regenerate catalog from known good skill files; no database migrations.
 **Evidence:** Only actual executed command and output may be reported as PASS. Running CI is not the same as enforcing branch protection.
+
+The manager tests cover real package copies, guide lookup, drift, symlink rejection, idempotence, update failure recovery and rollback. Native host activation requires separate evidence.

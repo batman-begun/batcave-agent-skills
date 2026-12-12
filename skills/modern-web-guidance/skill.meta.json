@@ -1,0 +1,7 @@
+{
+  "version": "1.0.4+batcave.1",
+  "category": "web",
+  "tags": ["frontend", "html", "css", "javascript", "accessibility", "performance"],
+  "runtime_requirements": ["read-markdown"],
+  "license": "Apache-2.0"
+}

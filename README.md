@@ -1,6 +1,6 @@
 # Batcave Agent Skills
 
-Reusable skills for AI agents that design interfaces, turn images into motion, explore research questions, or keep projects moving across sessions and contributors.
+A shared, versioned skill registry for AI agents that design interfaces, turn images into motion, explore research questions, or keep projects moving across sessions and contributors.
 
 [![Registry validation](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml) [Registry license](LICENSE) · [Skill catalog](catalog.json) · [Quick start](#quick-start) · [All showcases](docs/showcase/README.md)
 
@@ -19,6 +19,8 @@ Reusable skills for AI agents that design interfaces, turn images into motion, e
 
 | Skill | Use it to | Example |
 | --- | --- | --- |
+| [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Choose a compatible install method, verify files and recover a previous version. | [Lifecycle](docs/registry.md) |
+| [Modern Web Guidance](skills/modern-web-guidance/SKILL.md) | Look up browser, accessibility and performance patterns offline. | [215 guides](skills/modern-web-guidance/INDEX.md) |
 | [FFmpeg Motion Director](skills/ffmpeg-motion-director/SKILL.md) | Turn a set of still images into 30-second clips and batched ZIPs with motion plans and render reports. | [FX showcase](docs/showcase/ffmpeg-motion-director/README.md) |
 | [Hallmark Web Design](skills/hallmark-web-design/SKILL.md) | Design or audit an interface and preserve working user journeys during a redesign. | [Before and after](docs/showcase/hallmark-web-design/README.md) |
 | [HanYu Visual Lab](skills/hanyu-visual-lab/SKILL.md) | Turn Chinese, Pinyin and Vietnamese lesson data into an infographic with real typeset text. | [Lesson and source](docs/showcase/hanyu-visual-lab/README.md) |
@@ -29,6 +31,12 @@ Reusable skills for AI agents that design interfaces, turn images into motion, e
 | [Universal Project Repository](skills/universal-project-repository/SKILL.md) | Give a project a durable record of intent, decisions, current state and verification. This registry uses the approach. | [Tour this repo](#tour-the-registry) |
 
 ## Quick start
+
+Give an agent this instruction once per environment, substituting the desired task.
+
+> Read [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) at the approved registry commit. Select the skill for my task. Install within the authorized project scope if supported, verify activation and report the version. Otherwise use it read-only.
+
+See [distribution and recovery](docs/registry.md) for pinning, local installs, updates and rollback.
 
 Pick a skill above and ask your agent to read its `SKILL.md` and linked requirements before starting. For example, “Use FFmpeg Motion Director to inspect these images, assign motion effects, and render the first batch.”
 
@@ -58,4 +66,4 @@ python3 -m unittest discover -s tests -v
 
 ## Licensing
 
-Registry code and documentation are covered by [MIT](LICENSE). Check the license for each skill and any separately documented media. Hallmark retains its [upstream MIT notice](skills/hallmark-web-design/LICENSE.upstream). WonderAnime's MIT grant covers its written material. Its private visual references have no public license grant.
+Modern Web Guidance includes adapted [Apache-2.0 material](skills/modern-web-guidance/LICENSE.upstream). Registry code and original documentation are covered by [MIT](LICENSE). Check the license for each skill and any separately documented media. Hallmark retains its [upstream MIT notice](skills/hallmark-web-design/LICENSE.upstream). WonderAnime's MIT grant covers its written material. Its private visual references have no public license grant.

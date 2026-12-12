@@ -7,3 +7,5 @@
 **Source hygiene:** Keep secrets and private skill bundles out of public tree. No automated publishing or artifact execution. Registry discovery is read-only. PR-based review and branch protection recommended (not configured in this scaffold).
 
 **Security limits:** No automatic secret scanning, virus scanning, legal/licensing judgment or full supply-chain proof. A passing validator only checks layout/metadata/catalog integrity.
+
+Catalog checks also cover package file paths and bytes. The optional [folder adapter](../docs/registry.md) performs explicit local operations only. CI exercises it in temporary directories.

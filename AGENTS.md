@@ -1,5 +1,9 @@
 # Agent entrypoint
 
+For consumption, start with [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md). Pin a trusted registry commit and use its matching catalog, files and helper. Keep installation scoped and report read-only use explicitly.
+
+## Registry maintenance
+
 Read in order: `README.md` → `PROJECT.json` → `state/STATUS.md` → `knowledge/CONSTRAINTS.md`. For skill discovery, read [catalog.json](catalog.json) on `main` and load only the selected entrypoint and its supporting files. If the catalog cannot be fetched, the README lists direct skill entrypoints.
 
 This public repository is for discoverable, approved skills. Do not import a Library archive, private files, credentials, personal memories, external links with tokens, or copyrighted third-party assets directly into `skills/`.

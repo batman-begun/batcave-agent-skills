@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "category": "operations",
+  "tags": ["registry", "discovery", "installation", "verification", "rollback"],
+  "runtime_requirements": ["read-markdown"],
+  "license": "MIT"
+}
