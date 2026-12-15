@@ -1,0 +1,25 @@
+# Computational Arts — v0.1.0 (experimental)
+Experimental research starter: code-driven media creation, with Atelier (still) and Cinema (motion) sharing a small artistic and technical core. Original scaffold; upstream code is not vendored. Neither quality parity with generative models nor benchmark improvements have been established.
+
+## Use
+Give your coding agent the root `SKILL.md` and access to the entire tree. It routes to `atelier/WORKFLOW.md` or `cinema/WORKFLOW.md` and loads relevant core documents. Run the included smoke test from this skill directory:
+
+```sh
+python -m pip install -r requirements.txt
+python tools/probe.py
+python examples/paper_landscape.py --output out --video
+python -m unittest discover -s tests -v
+```
+
+FFmpeg and ffprobe must be on PATH for video. Cairo's native library must be installed (for example libcairo2 on Debian). The demo creates an original procedural landscape and a short animation, not a photorealism benchmark. Outputs are generated locally and are not required dependencies. Use `--no-video` (default) for still only.
+
+## Layout
+- `core/`: brief, visual theory, scene planning, critique, evidence contract.
+- `atelier/`, `cinema/`: specialized production workflows.
+- `engines/`: adapter guidance; Cairo is executable in this starter. Other adapters are candidates, not implemented integrations.
+- `library/`: reusable technique records and original functions.
+- `benchmarks/`: paired evaluation protocol, task examples and rubric.
+- `research/`: sources, audit status, integration backlog.
+
+## Status and boundaries
+No upstream code copied. No automatic external downloads, asset acquisition, API calls, generation models or publishing. The research register documents what was inspected and what still needs audit. Do not treat the smoke test as evidence of artistic superiority. Original package code and prose are MIT-licensed; see LICENSE. Do not publish upstream assets without permission. Demo media are generated locally, not tracked in this registry snapshot; the smoke report records the original staging run.

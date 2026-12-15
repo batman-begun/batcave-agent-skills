@@ -19,6 +19,7 @@ A shared, versioned skill registry for AI agents that design interfaces, turn im
 
 | Skill | Use it to | Example |
 | --- | --- | --- |
+| [Computational Arts](skills/computational-arts/SKILL.md) | Create still images and video with graphics code, visual critique and reproducible evidence. | [Experimental starter](skills/computational-arts/README.md) |
 | [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Choose a compatible install method, verify files and recover a previous version. | [Lifecycle](docs/registry.md) |
 | [Modern Web Guidance](skills/modern-web-guidance/SKILL.md) | Look up browser, accessibility and performance patterns offline. | [215 guides](skills/modern-web-guidance/INDEX.md) |
 | [FFmpeg Motion Director](skills/ffmpeg-motion-director/SKILL.md) | Turn a set of still images into 30-second clips and batched ZIPs with motion plans and render reports. | [FX showcase](docs/showcase/ffmpeg-motion-director/README.md) |

@@ -60,6 +60,30 @@
       "sha256": "36744931eb01c40d4c201d48b1fa58727e3af37dc728dd2d1eb295a5955df85e"
     },
     {
+      "id": "computational-arts",
+      "name": "computational-arts",
+      "description": "Create or improve still images or video by writing graphics code, with visual review, reproducible artifacts and explicit quality gates. Use when the user asks for code-driven media or selects this skill.",
+      "entrypoint": "skills/computational-arts/SKILL.md",
+      "version": "0.1.0",
+      "category": "design",
+      "tags": [
+        "procedural-art",
+        "code-driven-media",
+        "image",
+        "video",
+        "visual-critique"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "graphics-runtime-for-rendering",
+        "visual-inspection-for-quality-gate",
+        "optional:python3-cairocffi-and-native-cairo",
+        "optional:ffmpeg-and-ffprobe"
+      ],
+      "license": "MIT",
+      "sha256": "be8b8ac13c48aab94c19fb3a7be578faaff763c4c29c911136aa83a199bed0d6"
+    },
+    {
       "id": "ffmpeg-motion-director",
       "name": "ffmpeg-motion-director",
       "description": "Use on explicit request to turn still images, folders or image ZIPs into cinematic 30-second videos. Inspect images, choose among 15 FFmpeg motion effects and deliver verified ZIPs of up to five clips per batch.",
