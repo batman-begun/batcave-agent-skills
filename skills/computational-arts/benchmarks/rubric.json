@@ -1,0 +1,44 @@
+{
+  "scale": {
+    "1": "major defects",
+    "2": "weak",
+    "3": "adequate",
+    "4": "strong",
+    "5": "matches intended professional reference"
+  },
+  "technical_gate": [
+    "playable_or_decodable",
+    "resolution",
+    "duration_if_video",
+    "source_reproducible",
+    "mode_compliant"
+  ],
+  "common": [
+    "brief_fidelity",
+    "composition",
+    "color_value",
+    "geometry",
+    "lighting_material",
+    "polish"
+  ],
+  "video": [
+    "motion",
+    "continuity",
+    "pacing",
+    "audio_sync_if_required"
+  ],
+  "record": [
+    "model",
+    "harness",
+    "engine",
+    "mode",
+    "budget",
+    "artifact_hash",
+    "reviewer",
+    "findings",
+    "gate",
+    "scores",
+    "elapsed_seconds",
+    "cost_if_known"
+  ]
+}

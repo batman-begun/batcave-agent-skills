@@ -1,0 +1,18 @@
+---
+name: computational-arts
+description: Create or improve still images or video by writing graphics code, with visual review, reproducible artifacts and explicit quality gates. Use when the user asks for code-driven media or selects this skill.
+---
+# Computational Arts v0.1.0
+Goal: serve the artistic brief, not merely produce runnable code. Never substitute a generated image/video model when code-only mode is required. Do not use generative media without authorization.
+
+## Routing and execution
+1. Determine deliverable, medium, aspect, style, intended emotion, references, required elements, forbidden methods, runtime and iteration budget. Infer harmless defaults and state them. Load `core/brief.md` and `core/art-direction.md`.
+2. Load `atelier/WORKFLOW.md` for stills or `cinema/WORKFLOW.md` for motion. For both, share scene intent, not duplicate code. Use `core/scene.md` for nontrivial layout. Inspect available tools using `tools/probe.py` or native equivalent. Choose engine based on scene, not habit; consult `engines/README.md`.
+3. Produce an intentional design and a low-cost visual prototype. Validate composition before detailed work; validate material and lighting before high-res export. For video validate timing with an animatic before full render.
+4. Render, actually inspect the output visually, log findings against the brief, make targeted changes, re-render and verify each change. Use `core/visual-gate.md`. If no visual tool, mark visual gate BLOCKED, never PASS. If constrained, ship best playable output and label remaining defects. Do not count a successful exit as artistic approval.
+5. Deliver media, editable source, run instructions, manifest, and limitations. Use `core/evidence.md`. Do not promote a technique until its evidence and license are recorded. No unsupported claims of quality parity.
+
+## Operating modes
+- pure-code: procedural geometry, materials, animation and sound synthesis; only user-approved reference inputs, not copied into output. No pretrained generative media or third-party media assets.
+- asset-assisted: licensed existing assets permitted when user authorizes; record provenance and dependencies. No generation models unless separately authorized.
+- hybrid: generation models only when user explicitly permits. Never compare a hybrid run as if pure-code.
