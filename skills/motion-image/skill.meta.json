@@ -1,0 +1,7 @@
+{
+  "version": "0.3.0",
+  "category": "design",
+  "tags": ["cinemagraph", "animation", "compositing", "ffmpeg", "motion-design"],
+  "runtime_requirements": ["read-markdown", "visual-inspection", "video-reference-access", "code-execution-for-rendering", "python3", "ffmpeg", "ffprobe", "optional:image-editing"],
+  "license": "NOASSERTION"
+}

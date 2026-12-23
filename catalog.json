@@ -194,6 +194,33 @@
       "sha256": "a665de65100b80358e289370e8c790b749cca38350a2182364aef7837f4dc089"
     },
     {
+      "id": "motion-image",
+      "name": "motion-image",
+      "description": "Plan, animate or critique a still photograph or artwork as a short film or cinemagraph. Use for scene-specific motion, preparing an image for later animation, compositing and realism checks. Skip simple photo edits and transcoding.",
+      "entrypoint": "skills/motion-image/SKILL.md",
+      "version": "0.3.0",
+      "category": "design",
+      "tags": [
+        "cinemagraph",
+        "animation",
+        "compositing",
+        "ffmpeg",
+        "motion-design"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "visual-inspection",
+        "video-reference-access",
+        "code-execution-for-rendering",
+        "python3",
+        "ffmpeg",
+        "ffprobe",
+        "optional:image-editing"
+      ],
+      "license": "NOASSERTION",
+      "sha256": "99f4f6cc30b7aca79cdbe269a3524e08f7f7fe1dd124bacb9d1c4a02507be99f"
+    },
+    {
       "id": "universal-project-repository",
       "name": "universal-project-repository",
       "description": "Set up, resume, audit or hand off durable human–AI projects across software, fiction, comics, research, philosophy, business and mixed domains. Use for new project repositories, substantial checkpoints, canon or specification updates, repository adoption, public project entrypoints and independent review packets. Skip routine edits and one-off chats unless they affect a durable project record.",
