@@ -3,7 +3,7 @@
 |---|---|---|
 | Cairo / cairocffi | 2D illustration, compositing, paths | executable demo |
 | Skia | accelerated 2D, vector effects | candidate |
-| Blender / Cycles | offline 3D stills, cinematic animation | candidate |
+| Blender / Cycles | offline 3D stills, locked-camera motion | [executable plate adapter](cycles/README.md) |
 | Houdini / Karma | simulations, procedural film pipelines | candidate; license/runtime required |
 | GLSL/WGSL | procedural fields, raymarching | candidate; GPU/runtime dependent |
 | Remotion/Manim | motion design and mathematical animation | candidate |
