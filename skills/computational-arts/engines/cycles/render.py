@@ -8,6 +8,10 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from surface import Graph
+
 root = Path(sys.argv[sys.argv.index('--') + 1])
 job = json.loads((root / 'job.json').read_text())
 spec = job['scene']
@@ -28,6 +32,12 @@ scene.cycles.use_denoising = False
 scene.cycles.use_adaptive_sampling = False
 scene.world = bpy.data.worlds.new('Fill')
 scene.world.color = spec['ambient']
+if 'environment' in spec:
+    scene.world.use_nodes = True
+    if not job.get("hdri"):
+        scene.world.cycles.sampling_method = "MANUAL"
+        scene.world.cycles.sample_map_resolution = 128
+    Graph(scene.world.node_tree).environment(spec['environment'], job.get('hdri'))
 
 
 def aim(obj, target):
@@ -45,6 +55,9 @@ for source in spec['lights']:
     lamp.data.energy = source['watts']
     lamp.data.color = source['rgb']
     lamp.data.size = source['size']
+    if 'height' in source:
+        lamp.data.shape = 'RECTANGLE'
+        lamp.data.size_y = source['height']
     aim(lamp, source.get('target', [0, 0, 0]))
 
 
@@ -53,6 +66,9 @@ def material(name):
     m = bpy.data.materials.new(name)
     m.use_nodes = True
     tree = m.node_tree
+    if not p.get('grain'):
+        Graph(tree).finish(p)
+        return m
     bs = tree.nodes['Principled BSDF'].inputs
     bs['Base Color'].default_value = (*p['rgb'], 1)
     bs['Metallic'].default_value = p['metal']

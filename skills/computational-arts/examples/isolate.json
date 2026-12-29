@@ -1,0 +1,14 @@
+{
+  "rows":{
+    "paint base":{"finish":"worn","fields":[],"breakthrough":null},
+    "+ texture":{"finish":"worn","breakthrough":null,
+      "fields":["mottle",{"period_mm":[9,9,9],"rough_delta":0.22,"height_mm":0.48,"tint_delta":0.22}]},
+    "+ exposed alloy":{"finish":"worn",
+      "fields":["mottle",{"period_mm":[9,9,9],"rough_delta":0.22,"height_mm":0.48,"tint_delta":0.22}],
+      "breakthrough":{"period_mm":32,"threshold":0.61,"width":0.025,"substrate":"satin_alloy"}}
+  },
+  "columns":{
+    "narrow source":{"name":"grazing","spread":0.45},
+    "broad source":{"name":"grazing","spread":2.5}
+  }
+}

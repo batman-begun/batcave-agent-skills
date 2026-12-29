@@ -1,0 +1,15 @@
+{
+  "size":[480,280], "samples":36, "softness":1, "fps":24, "frames":24, "seed":17,
+  "camera":{"eye":[0,-0.69,0.34],"target":[0,0,0.077],"mm":54},
+  "rig":{"name":"soft_window","scale":0.15,"origin":[0,0,0.065]},
+  "receiver":{"shadow":1,"reflection":1,"blur":3,"feather":0.12},
+  "materials":{
+    "sample":{"finish":"worn"},
+    "support":{"finish":"matte","rgb":[0.14,0.14,0.14]}
+  },
+  "floor":"support",
+  "objects":[
+    {"shape":"sphere","xy":[-0.111,0],"scale":0.174,"material":"sample"},
+    {"shape":"box","xy":[0.102,0],"scale":0.144,"material":"sample","yaw":-24,"degrees_per_second":55}
+  ]
+}
