@@ -1,5 +1,12 @@
-# Computational Arts — v0.2.0 (experimental)
+# Computational Arts — v0.3.0 (experimental)
 Experimental research starter: code-driven media creation, with Atelier (still) and Cinema (motion) sharing a small artistic and technical core. Original scaffold; upstream code is not vendored. Neither quality parity with generative models nor benchmark improvements have been established.
+
+## Surface Fidelity & Material Laboratory
+[Build and compare finishes, rigs and contact rules](library/surface/README.md). From this directory with the Cycles prerequisites installed, render a controlled study on two surfaces with one shared material slot.
+
+    python -B tools/material_lab.py examples/surface.json /tmp/study --matrix examples/isolate.json
+
+Inspect sheet.png and reuse a cell JSON directly for still or motion rendering. The example uses only procedural assets.
 
 ## 3D stills and motion
 [Cycles quickstart and scene contract](engines/cycles/README.md). Render the included procedural inlay study or place your own geometry on a real photograph. This is an experimental first adapter with manual calibration.

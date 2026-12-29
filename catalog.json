@@ -64,14 +64,16 @@
       "name": "computational-arts",
       "description": "Create or improve still images or video by writing graphics code, with visual review, reproducible artifacts and explicit quality gates. Use when the user asks for code-driven media or selects this skill.",
       "entrypoint": "skills/computational-arts/SKILL.md",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "design",
       "tags": [
         "procedural-art",
         "code-driven-media",
         "image",
         "video",
-        "visual-critique"
+        "visual-critique",
+        "materials",
+        "lighting"
       ],
       "runtime_requirements": [
         "read-markdown",
@@ -83,7 +85,7 @@
         "optional:python3-numpy-pillow"
       ],
       "license": "MIT",
-      "sha256": "d23e57265ca334670215dfa804b6c9367c8fe0f584c0a620cd3015fb8b1c3703"
+      "sha256": "70246a3d70949573be884f662a4c6a16eabb0d42e538211467da5d9d2c825e11"
     },
     {
       "id": "ffmpeg-motion-director",
