@@ -1,5 +1,8 @@
-# Computational Arts — v0.1.0 (experimental)
+# Computational Arts — v0.2.0 (experimental)
 Experimental research starter: code-driven media creation, with Atelier (still) and Cinema (motion) sharing a small artistic and technical core. Original scaffold; upstream code is not vendored. Neither quality parity with generative models nor benchmark improvements have been established.
+
+## 3D stills and motion
+[Cycles quickstart and scene contract](engines/cycles/README.md). Render the included procedural inlay study or place your own geometry on a real photograph. This is an experimental first adapter with manual calibration.
 
 ## Use
 Give your coding agent the root `SKILL.md` and access to the entire tree. It routes to `atelier/WORKFLOW.md` or `cinema/WORKFLOW.md` and loads relevant core documents. Run the included smoke test from this skill directory:
@@ -16,7 +19,7 @@ FFmpeg and ffprobe must be on PATH for video. Cairo's native library must be ins
 ## Layout
 - `core/`: brief, visual theory, scene planning, critique, evidence contract.
 - `atelier/`, `cinema/`: specialized production workflows.
-- `engines/`: adapter guidance; Cairo is executable in this starter. Other adapters are candidates, not implemented integrations.
+- `engines/`: adapter guidance; Cairo and Blender/Cycles are executable. See engines/README.md for candidate integrations.
 - `library/`: reusable technique records and original functions.
 - `benchmarks/`: paired evaluation protocol, task examples and rubric.
 - `research/`: sources, audit status, integration backlog.

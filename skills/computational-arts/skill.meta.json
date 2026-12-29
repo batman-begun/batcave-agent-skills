@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "category": "design",
   "tags": [
     "procedural-art",
@@ -13,7 +13,9 @@
     "graphics-runtime-for-rendering",
     "visual-inspection-for-quality-gate",
     "optional:python3-cairocffi-and-native-cairo",
-    "optional:ffmpeg-and-ffprobe"
+    "optional:ffmpeg-and-ffprobe",
+    "optional:blender-cycles",
+    "optional:python3-numpy-pillow"
   ],
   "license": "MIT"
 }
