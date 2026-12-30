@@ -1,5 +1,9 @@
-# Computational Arts — v0.3.0 (experimental)
+# Computational Arts — v0.4.0 (experimental)
 Experimental research starter: code-driven media creation, with Atelier (still) and Cinema (motion) sharing a small artistic and technical core. Original scaffold; upstream code is not vendored. Neither quality parity with generative models nor benchmark improvements have been established.
+
+## Materiality & Physical Light
+
+[Start with the perceptual brief](core/material-perception.md). [Run the daylight study](library/lighting/daylight.md) on a two-metre wall with a tapered buttress. Routes solids, liquids, scattering materials, fibres, terrain and volumes with explicit support limits. The bundled render evidence covers opaque architecture. Includes four procedural recipes, a rotation sweep, projected-scale estimates and a human review template. Uses the existing local Cycles runtime. No downloads or network access at runtime.
 
 ## Surface Fidelity & Material Laboratory
 [Build and compare finishes, rigs and contact rules](library/surface/README.md). From this directory with the Cycles prerequisites installed, render a controlled study on two surfaces with one shared material slot.

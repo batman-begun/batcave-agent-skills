@@ -108,6 +108,18 @@ def resolve(scene):
     if 'shoulder' in out:
         scalar(out['shoulder'], 0, .999)
     out['materials'] = {name: finish(p, lib) for name,p in out['materials'].items()}
+    if 'daylight' in out:
+        if any(k in out for k in ('environment', 'ambient', 'rig')):
+            raise ValueError('Daylight supplies the world. Remove environment, ambient and rig.')
+        sky = out['daylight']
+        restrict(sky, 'rotation elevation diameter strength dust')
+        for key, default, low, high in (
+                ('rotation', 0, 0, 360), ('elevation', 30, 0, 90),
+                ('diameter', .53, .1, 10), ('strength', .2, 0, 100),
+                ('dust', 1, 0, 10)):
+            scalar(sky.setdefault(key, default), low, high)
+        out['ambient'] = [0, 0, 0]
+        out.setdefault('lights', [])
     if 'rig' in out:
         if 'lights' in out or 'ambient' in out:
             raise ValueError('Rig supplies lights and fill. Remove lights and ambient.')
