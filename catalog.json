@@ -85,7 +85,7 @@
         "optional:python3-numpy-pillow"
       ],
       "license": "MIT",
-      "sha256": "3b6cff2a0d1bea117294207d2c2d97556e7395454834de5ae795ec2d21db760d"
+      "sha256": "3a6632f1da8578adf5b8f87ef6ce31842bba6f5d7cfb3c910b80e5725b32d736"
     },
     {
       "id": "ffmpeg-motion-director",

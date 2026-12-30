@@ -14,6 +14,8 @@ A 9 mm feature in the example spans 5.616, 1.296 and 0.054 pixels. Below two pix
 | Fine detail | Pores, crystals, scratches | Inspect projection and motion before adding contrast |
 | Unresolved detail | Microfacet variation | Compare highlight width under fixed source extent |
 
+For fur and vegetation, measure strand or blade spacing and test clumping at distance. For sand, compare grains near camera and larger moisture patterns farther away. For skin, distinguish visible pores from unresolved scattering. The calculator estimates projection only and does not implement these response models.
+
 ## History before randomness
 
 Trace a mark back to fabrication, exposure, contact or repair. Identify where it should start, where it should stop and which areas would be sheltered. Use stable object coordinates and a fixed seed. For rigid upright walls local Z can suggest gravity. For tilted pieces author runoff in the installed orientation. Avoid streaks through covered joints. On horizontal faces consider pooling instead. Use separate slots or authored masks for exposed and protected regions.

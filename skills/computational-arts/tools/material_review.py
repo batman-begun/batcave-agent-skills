@@ -11,7 +11,7 @@ def record(paths, intent):
     views = {}
     for name, path in zip(('close', 'medium', 'wide'), paths):
         views[name] = dict(file=path.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                           identity='', apparent_weight='', contact='', history='', repair='')
+                           identity='', intended_sensation='', response_model='', contact='', history='', repair='')
     return dict(intent=intent, views=views, relighting='', motion='', encoded_playback='',
                 evidence='', decision='pending')
 
