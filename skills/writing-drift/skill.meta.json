@@ -1,0 +1,18 @@
+{
+  "version": "0.1.0",
+  "category": "writing",
+  "tags": [
+    "vietnamese",
+    "fiction",
+    "prose",
+    "creative-writing",
+    "editing",
+    "voice"
+  ],
+  "runtime_requirements": [
+    "read-markdown",
+    "vietnamese-language-capability",
+    "optional:write-like-me"
+  ],
+  "license": "NOASSERTION"
+}

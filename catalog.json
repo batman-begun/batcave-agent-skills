@@ -264,6 +264,29 @@
       ],
       "license": "MIT",
       "sha256": "5398603e36d00988e63c915ddde5d7ea2c388bc51bd42fca17e5d6311528e79d"
+    },
+    {
+      "id": "writing-drift",
+      "name": "writing-drift",
+      "description": "Sáng tác, viết tiếp và biên tập văn xuôi tiếng Việt theo giọng Tâm (Nửa Người Nửa Dơi). Dùng cho truyện, tản văn, độc thoại, đối thoại, lời tác giả, yêu cầu “viết như tao”, “bớt mùi AI” trong văn chương và khi dùng Write Like Me cho văn chương. Bỏ qua chat thường, văn bản công việc, dịch sát, soát lỗi đơn thuần và yêu cầu viết theo giọng khác.",
+      "entrypoint": "skills/writing-drift/SKILL.md",
+      "version": "0.1.0",
+      "category": "writing",
+      "tags": [
+        "vietnamese",
+        "fiction",
+        "prose",
+        "creative-writing",
+        "editing",
+        "voice"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "vietnamese-language-capability",
+        "optional:write-like-me"
+      ],
+      "license": "NOASSERTION",
+      "sha256": "6eef36f6bbdbfc84b30d7e2d215e9cf203704f2e0d964ad1ba11f5cfce74d427"
     }
   ]
 }
