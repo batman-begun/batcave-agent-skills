@@ -17,7 +17,7 @@ def variant(source, slot, finish, rig):
     if slot not in scene['materials']:
         raise ValueError(f'Unknown material slot: {slot}')
     scene['materials'][slot] = deepcopy(finish)
-    for key in ('ambient', 'lights', 'environment'):
+    for key in ('ambient', 'lights', 'environment', 'daylight'):
         scene.pop(key, None)
     scene['rig'] = {**scene.get('rig', {}), **rig}
     plate.validate(surface_rules.resolve(scene))
@@ -65,15 +65,18 @@ def main():
         p.error('Matrix needs rows and columns')
     cells = {f'r{i}-c{j}': variant(source, args.slot, finish, rig)
              for i, finish in enumerate(rows.values()) for j, rig in enumerate(cols.values())}
-    out = args.out
+    render_cells(args.out, dict(matrix, slot=args.slot), cells, source['size'])
+
+
+def render_cells(out, matrix, cells, size):
     out.mkdir(parents=True, exist_ok=False)
-    (out/'matrix.json').write_text(json.dumps(dict(matrix, slot=args.slot), indent=2)+'\n')
+    (out/'matrix.json').write_text(json.dumps(matrix, indent=2)+'\n')
     for name, scene in cells.items():
         config = out/(name+'.json')
         config.write_text(json.dumps(scene, indent=2)+'\n')
         subprocess.run([sys.executable, '-B', str(Path(plate.__file__)), str(config),
                         str(out/name)], check=True)
-    sheet(out, rows, cols, source['size'])
+    sheet(out, matrix['rows'], matrix['columns'], size)
 
 
 if __name__ == '__main__':

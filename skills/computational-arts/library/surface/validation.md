@@ -10,3 +10,9 @@ The original procedural studies run offline in Blender 4.3.2 Cycles CPU with see
 | Environment and motion | A synthetic Radiance map, two finishes and an opaque generated plate run through still and motion paths. The matching PNG is byte-identical before video encoding. | This checks reproducibility and wiring. A constant map cannot test azimuth alignment. |
 
 Run `CA_INTEGRATION=1 python -B -m unittest discover -s tests -v` from the skill root for the numerical checks, including legacy scenes. Re-evaluate visual quality per shot. There is no claim of automatic photographic matching.
+
+## 0.4 daylight study
+
+The procedural pier study was inspected at 320 × 240 per cell, 48 samples, seed 17, with the Blender 4.3 Python module. At 35 degrees the front sits in shade. At 100 the return catches direct light. At 260 the buttress casts a diagonal shadow across the wall. The second row shows vertical streaks most distinctly on illuminated faces. Shadow noise remains visible. These are static observations for this camera only.
+
+The opt-in daylight regression checks that the two extreme directions produce substantially different pixel values. It cannot decide which direction conveys weight or establish temporal stability.

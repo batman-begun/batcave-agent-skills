@@ -2,7 +2,7 @@
 name: computational-arts
 description: Create or improve still images or video by writing graphics code, with visual review, reproducible artifacts and explicit quality gates. Use when the user asks for code-driven media or selects this skill.
 ---
-# Computational Arts v0.3.0
+# Computational Arts v0.4.0
 Goal: serve the artistic brief, not merely produce runnable code. Never substitute a generated image/video model when code-only mode is required. Do not use generative media without authorization.
 
 ## Routing and execution
@@ -11,6 +11,9 @@ Goal: serve the artistic brief, not merely produce runnable code. Never substitu
 3. Produce an intentional design and a low-cost visual prototype. Validate composition before detailed work; validate material and lighting before high-res export. For video validate timing with an animatic before full render.
 4. Render, actually inspect the output visually, log findings against the brief, make targeted changes, re-render and verify each change. Use `core/visual-gate.md`. If no visual tool, mark visual gate BLOCKED, never PASS. If constrained, ship best playable output and label remaining defects. Do not count a successful exit as artistic approval.
 5. Deliver media, editable source, run instructions, manifest, and limitations. Use `core/evidence.md`. Do not promote a technique until its evidence and license are recorded. No unsupported claims of quality parity.
+
+## Materiality & Physical Light
+For physical surfaces read core/material-perception.md before tuning a finish. Ask what the material should feel like. If a solid feels weightless, test support, thickness and shadow direction before increasing bump. Use tools/daylight_lab.py for outdoor comparisons. Check projected detail with tools/surface_scale.py and record the close, medium and wide views with tools/material_review.py. Keep design judgments separate from numerical checks.
 
 ## Surface Fidelity & Material Laboratory
 For physical materials, relighting or matching a photograph, read library/surface/README.md. Define physical scale, surface response, light direction and angular size, environment and support as separate decisions. Use tools/material_lab.py with examples/isolate.json or a custom matrix to vary one factor at a time. Prefer reusable fields and lighting settings over mesh-specific shader branches. Verify contact, highlight detail and temporal stability at delivery size. Record measured cues separately from guesses.

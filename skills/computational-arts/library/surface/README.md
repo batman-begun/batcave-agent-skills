@@ -1,10 +1,12 @@
 # Surface Fidelity & Material Laboratory
 
-Version 0.3.0 • experimental • original code and recipes under the package MIT license. The numbers are editable starting points. They have no measured BRDF or camera calibration behind them. No third-party textures are embedded.
+Version 0.4.0 • experimental • original code and recipes under the package MIT license. The numbers are editable starting points. They have no measured BRDF or camera calibration behind them. No third-party textures are embedded.
+
+For daylight use the [physical sky study](../lighting/daylight.md). See [scale and surface history](multiscale.md) for the four new finishes. The studio rig matrix replaces daylight when present.
 
 ## Controlled comparison
 
-From the skill root with the [Cycles prerequisites](../../engines/cycles/README.md), start with the six-cell test. Use fresh output directories outside the skill. The second command runs 18 independent still jobs. Each job renders three passes.
+From the skill root with the [Cycles prerequisites](../../engines/cycles/README.md), start with the six-cell test. Use fresh output directories outside the skill. The second command runs 30 independent still jobs. Each job renders three passes.
 
     python -B tools/material_lab.py examples/surface.json /tmp/isolated --matrix examples/isolate.json
     python -B tools/material_lab.py examples/surface.json /tmp/finishes

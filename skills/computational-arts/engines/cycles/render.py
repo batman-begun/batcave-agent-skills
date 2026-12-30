@@ -32,7 +32,21 @@ scene.cycles.use_denoising = False
 scene.cycles.use_adaptive_sampling = False
 scene.world = bpy.data.worlds.new('Fill')
 scene.world.color = spec['ambient']
-if 'environment' in spec:
+if 'daylight' in spec:
+    daylight = spec['daylight']
+    scene.world.use_nodes = True
+    tree = scene.world.node_tree
+    sky = tree.nodes.new('ShaderNodeTexSky')
+    sky.sky_type = 'NISHITA'
+    sky.sun_disc = True
+    sky.sun_rotation = math.radians(daylight['rotation'])
+    sky.sun_elevation = math.radians(daylight['elevation'])
+    sky.sun_size = math.radians(daylight['diameter'])
+    sky.dust_density = daylight['dust']
+    bg = tree.nodes['Background']
+    bg.inputs['Strength'].default_value = daylight['strength']
+    tree.links.new(sky.outputs[0], bg.inputs['Color'])
+elif 'environment' in spec:
     scene.world.use_nodes = True
     if not job.get("hdri"):
         scene.world.cycles.sampling_method = "MANUAL"

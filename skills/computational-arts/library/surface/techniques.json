@@ -7,6 +7,15 @@
     "orange_peel": {"period_mm":[3.5,3.5,3.5], "rough_delta":0.055, "height_mm":0.035}
   },
   "finishes": {
+    "cast_concrete": {"rgb":[0.165,0.153,0.138], "metal":0, "rough":0.81, "fields":["mottle","pores"]},
+    "rain_concrete": {"rgb":[0.165,0.153,0.138], "metal":0, "rough":0.81, "fields":["mottle","pores",
+      {"period_mm":[210,210,1800],"rough_delta":0.08,"tint_delta":0.64,"height_mm":0.6},
+      {"period_mm":[45,45,680],"tint_delta":0.32,"height_mm":0.21}]},
+    "split_granite": {"rgb":[0.094,0.094,0.099],"metal":0,"rough":0.73,"fields":["mottle",
+      {"period_mm":[19,19,12],"tint_delta":0.76,"height_mm":1.1,"rough_delta":0.18}]},
+    "aged_bronze": {"rgb":[0.51,0.24,0.09],"metal":1,"rough":0.36,"fields":["satin"],
+      "breakthrough":{"period_mm":82,"threshold":0.58,"width":0.05,
+        "substrate":{"rgb":[0.04,0.15,0.12],"metal":0,"rough":0.77,"fields":["pores"]}}},
     "satin_alloy": {"rgb":[0.71,0.73,0.75], "metal":1, "rough":0.32, "fields":["satin"]},
     "brushed": {"rgb":[0.77,0.79,0.81], "metal":1, "rough":0.32, "anisotropy":0.68, "fields":["mottle","brushing"]},
     "clearcoat": {"rgb":[0.015,0.099,0.154], "metal":0, "rough":0.34, "coat":0.87, "coat_rough":0.12, "fields":["orange_peel"]},
