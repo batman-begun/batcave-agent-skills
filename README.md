@@ -48,7 +48,7 @@ Motion Image helps an agent plan the shot before editing the still, write code f
 | --- | --- | --- |
 | [Motion Image](skills/motion-image/SKILL.md) | Plan a still for animation and write scene-specific motion code. | [Two films](docs/showcase/motion-image/README.md) |
 | [Computational Arts](skills/computational-arts/SKILL.md) | Create still images and video with graphics code, visual critique and reproducible evidence. | [Experimental starter](skills/computational-arts/README.md) |
-| [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Choose a compatible install method, verify files and recover a previous version. | [Lifecycle](docs/registry.md) |
+| [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Route web tasks, verify installs and recover a previous version. | [Lifecycle](docs/registry.md) |
 | [Modern Web Guidance](skills/modern-web-guidance/SKILL.md) | Look up browser, accessibility and performance patterns offline. | [215 guides](skills/modern-web-guidance/INDEX.md) |
 | [FFmpeg Motion Director](skills/ffmpeg-motion-director/SKILL.md) | Turn a set of still images into 30-second clips and batched ZIPs with motion plans and render reports. | [FX showcase](docs/showcase/ffmpeg-motion-director/README.md) |
 | [Hallmark Web Design](skills/hallmark-web-design/SKILL.md) | Design or audit an interface and preserve working user journeys during a redesign. | [Before and after](docs/showcase/hallmark-web-design/README.md) |
@@ -65,6 +65,8 @@ Motion Image helps an agent plan the shot before editing the still, write code f
 Give an agent this instruction once per environment, substituting the desired task.
 
 > Read [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) at the approved registry commit. Select the skill for my task. Install within the authorized project scope if supported, verify activation and report the version. Otherwise use it read-only.
+
+For web tasks, ask the manager to [route by outcome](skills/batcave-skill-manager/SKILL.md#route-before-loading-skills). For example, `python3 -I scripts/manage.py route browser-fix` selects Modern Web Guidance alone. Use `ux-audit` for a read-only review by both skills.
 
 See [distribution and recovery](docs/registry.md) for pinning, local installs, updates and rollback.
 

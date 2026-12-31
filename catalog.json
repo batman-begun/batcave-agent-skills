@@ -4,13 +4,15 @@
     {
       "id": "batcave-skill-manager",
       "name": "batcave-skill-manager",
-      "description": "Discover, adapt, install, verify, update or roll back selected Batcave skills across agent runtimes, including read-only environments.",
+      "description": "Route web design, browser fixes and UX audits between Hallmark and Modern Web Guidance. Discover, adapt, install, verify, update or roll back selected Batcave skills across agent runtimes, including read-only environments.",
       "entrypoint": "skills/batcave-skill-manager/SKILL.md",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "operations",
       "tags": [
         "registry",
         "discovery",
+        "routing",
+        "web",
         "installation",
         "verification",
         "rollback"
@@ -19,7 +21,7 @@
         "read-markdown"
       ],
       "license": "MIT",
-      "sha256": "e0fe9822f3b56843e3dd4be6f3251019fd4702780c0cd8721402e3ade2310f19"
+      "sha256": "f70f676c543937493947253425db325f82eb9bab0458c29a8ab3138bc6399126"
     },
     {
       "id": "coding-agents-collab-contributor",

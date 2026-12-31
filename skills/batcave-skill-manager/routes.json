@@ -1,0 +1,8 @@
+{
+  "new-ui": {"mode": "design", "skills": ["hallmark-web-design", "modern-web-guidance"]},
+  "redesign": {"mode": "redesign", "skills": ["hallmark-web-design", "modern-web-guidance"]},
+  "visual-audit": {"mode": "audit", "skills": ["hallmark-web-design"]},
+  "browser-fix": {"mode": "technical", "skills": ["modern-web-guidance"]},
+  "performance": {"mode": "technical", "skills": ["modern-web-guidance"]},
+  "ux-audit": {"mode": "audit", "skills": ["hallmark-web-design", "modern-web-guidance"]}
+}
