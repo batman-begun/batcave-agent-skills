@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Image"
+  short_description: "Plan and animate a still with scene-specific code"
+  default_prompt: "Use $motion-image to plan how this photograph should move, inspect real motion references and render a short clip."

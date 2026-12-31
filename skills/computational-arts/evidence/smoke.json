@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "scope": "historical staging smoke only; media not bundled; regenerate with render_command",
+  "mode": "pure-code",
+  "python": "3.13.5",
+  "cairo": "1.18.4",
+  "seed": 57,
+  "render_command": "python examples/paper_landscape.py --output out --video",
+  "tests": {
+    "passed": 3,
+    "failed": 0,
+    "video_decode": "pass"
+  },
+  "video": {
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "24/1"
+      }
+    ],
+    "format": {
+      "duration": "4.000000"
+    }
+  },
+  "original_staging_artifacts": {
+    "landscape.mp4": "d1016e1589b82dd567546f8aa5f2dc4f06cff0ce24e5495a80b386616ffcc65f",
+    "landscape.png": "06b0451e86ad53762b5107599e497d0843e4201349e57d582fc48daf7868d690"
+  },
+  "review": {
+    "still": "Visually inspected: readable layered silhouette and focal sun, coherent restrained palette; foreground trees repetitive, flat lake boundary and minimal texture. Stylized demo only.",
+    "video": "Decode and metadata checked; actual playback and loop seam not reviewed. Silent by design.",
+    "gate": "BLOCKED for full video artistic review",
+    "parity": "not assessed"
+  }
+}

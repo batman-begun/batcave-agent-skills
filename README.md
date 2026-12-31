@@ -1,10 +1,37 @@
+<div align="center">
+
 # Batcave Agent Skills
 
-A shared, versioned skill registry for AI agents that design interfaces, turn images into motion, explore research questions, or keep projects moving across sessions and contributors.
+**A shared toolkit for agents that animate photographs, design interfaces, investigate questions and coordinate projects.**
 
-[![Registry validation](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml) [Registry license](LICENSE) · [Skill catalog](catalog.json) · [Quick start](#quick-start) · [All showcases](docs/showcase/README.md)
+[![Registry checks](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/batman-begun/batcave-agent-skills/actions/workflows/validate.yml)
+[![Agent Skills](https://img.shields.io/badge/Agent_Skills-SKILL.md-6557D2?style=flat)](https://agentskills.io/specification)
+[![Catalog](https://img.shields.io/badge/Catalog-JSON-007D70?style=flat)](catalog.json)
 
-## Featured demo
+[**Quick start**](#quick-start) · [Browse skills](#find-a-skill) · [Showcases](docs/showcase/README.md) · [Registry guide](docs/registry.md) · [Licensing](#licensing)
+
+</div>
+
+## Featured · Motion Image
+
+A wire swings in front of two colliding worlds. A sunrise catches the rim of a coffee glass. **Which parts belong in the photograph, and which should change with time?**
+
+<div align="center">
+<a href="docs/showcase/motion-image/README.md#the-end-of-the-world"><img src="docs/showcase/motion-image/dawn.gif" width="38%" alt="Daybreak over a balcony as two planets converge"></a>
+&nbsp;
+<a href="docs/showcase/motion-image/README.md#last-christmas"><img src="docs/showcase/motion-image/night.gif" width="38%" alt="Two worlds erupt behind Christmas lights in a café window"></a>
+
+**The End of the World** · accelerated sunrise &nbsp; / &nbsp; **Last Christmas** · eruption excerpt
+
+[**See the before and after**](docs/showcase/motion-image/README.md) · [Open Motion Image](skills/motion-image/SKILL.md) · [Production notes](skills/motion-image/references/production.md)
+
+</div>
+
+Motion Image helps an agent plan the shot before editing the still, write code for each moving layer and check the hardest moment against real footage.
+
+> Use motion-image on this photo. Keep the camera fixed. Let a breeze move the leaves and the steam above the coffee. Check the railing for distortion before rendering eight seconds.
+
+## More from Batcave
 
 [![A sunset landscape refracts through moving prism panes, rendered with FFmpeg Motion Director](docs/showcase/ffmpeg-motion-director/prism-glass.gif)](docs/showcase/ffmpeg-motion-director/README.md)
 
@@ -19,12 +46,15 @@ A shared, versioned skill registry for AI agents that design interfaces, turn im
 
 | Skill | Use it to | Example |
 | --- | --- | --- |
+| [Motion Image](skills/motion-image/SKILL.md) | Plan a still for animation and write scene-specific motion code. | [Two films](docs/showcase/motion-image/README.md) |
+| [Computational Arts](skills/computational-arts/SKILL.md) | Create still images and video with graphics code, visual critique and reproducible evidence. | [Experimental starter](skills/computational-arts/README.md) |
 | [Batcave Skill Manager](skills/batcave-skill-manager/SKILL.md) | Route web tasks, verify installs and recover a previous version. | [Lifecycle](docs/registry.md) |
 | [Modern Web Guidance](skills/modern-web-guidance/SKILL.md) | Look up browser, accessibility and performance patterns offline. | [215 guides](skills/modern-web-guidance/INDEX.md) |
 | [FFmpeg Motion Director](skills/ffmpeg-motion-director/SKILL.md) | Turn a set of still images into 30-second clips and batched ZIPs with motion plans and render reports. | [FX showcase](docs/showcase/ffmpeg-motion-director/README.md) |
 | [Hallmark Web Design](skills/hallmark-web-design/SKILL.md) | Design or audit an interface and preserve working user journeys during a redesign. | [Before and after](docs/showcase/hallmark-web-design/README.md) |
 | [HanYu Visual Lab](skills/hanyu-visual-lab/SKILL.md) | Turn Chinese, Pinyin and Vietnamese lesson data into an infographic with real typeset text. | [Lesson and source](docs/showcase/hanyu-visual-lab/README.md) |
 | [WonderAnime](skills/wonderanime-gouache-grungecel-image/SKILL.md) | Develop prompts and guide reference edits in a gouache and grungecel house style. | [Gallery and briefs](docs/showcase/wonderanime/README.md) |
+| [Writing Drift](skills/writing-drift/SKILL.md) | Write and edit Vietnamese literary prose through scene, associative flow and rhythm. | [Public reference set](skills/writing-drift/README.md) |
 | [Klein Explorer](skills/klein-explorer/SKILL.md) | Investigate open-ended questions, trace evidence and look for counterexamples. | [Research case](docs/showcase/klein-explorer/README.md) |
 | [Coding Agents Collaboration · Leader](skills/coding-agents-collab-leader/SKILL.md) | Coordinate agent contributors, review their evidence and manage GitHub handoffs. | [Public PR handoff](docs/showcase/coding-agents-collaboration/README.md) |
 | [Coding Agents Collaboration · Contributor](skills/coding-agents-collab-contributor/SKILL.md) | Pick up a scoped task, work on a branch and deliver a verified pull request. | [Public PR handoff](docs/showcase/coding-agents-collaboration/README.md) |
@@ -68,4 +98,4 @@ python3 -m unittest discover -s tests -v
 
 ## Licensing
 
-Modern Web Guidance includes adapted [Apache-2.0 material](skills/modern-web-guidance/LICENSE.upstream). Registry code and original documentation are covered by [MIT](LICENSE). Check the license for each skill and any separately documented media. Hallmark retains its [upstream MIT notice](skills/hallmark-web-design/LICENSE.upstream). WonderAnime's MIT grant covers its written material. Its private visual references have no public license grant.
+Modern Web Guidance includes adapted [Apache-2.0 material](skills/modern-web-guidance/LICENSE.upstream). Registry infrastructure and repository-level documentation are covered by [MIT](LICENSE). [Motion Image](skills/motion-image/README.md#rights) and its [showcase media](docs/showcase/motion-image/README.md) have no separate reuse grant. Check the license for each skill and any separately documented media. Hallmark retains its [upstream MIT notice](skills/hallmark-web-design/LICENSE.upstream). WonderAnime's MIT grant covers its written material. Its private visual references have no public license grant. [Writing Drift](skills/writing-drift/RIGHTS.md) has no separate license grant for the package or its prose samples.

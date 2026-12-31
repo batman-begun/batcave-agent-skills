@@ -62,6 +62,34 @@
       "sha256": "36744931eb01c40d4c201d48b1fa58727e3af37dc728dd2d1eb295a5955df85e"
     },
     {
+      "id": "computational-arts",
+      "name": "computational-arts",
+      "description": "Create or improve still images or video by writing graphics code, with visual review, reproducible artifacts and explicit quality gates. Use when the user asks for code-driven media or selects this skill.",
+      "entrypoint": "skills/computational-arts/SKILL.md",
+      "version": "0.4.0",
+      "category": "design",
+      "tags": [
+        "procedural-art",
+        "code-driven-media",
+        "image",
+        "video",
+        "visual-critique",
+        "materials",
+        "lighting"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "graphics-runtime-for-rendering",
+        "visual-inspection-for-quality-gate",
+        "optional:python3-cairocffi-and-native-cairo",
+        "optional:ffmpeg-and-ffprobe",
+        "optional:blender-cycles",
+        "optional:python3-numpy-pillow"
+      ],
+      "license": "MIT",
+      "sha256": "3a6632f1da8578adf5b8f87ef6ce31842bba6f5d7cfb3c910b80e5725b32d736"
+    },
+    {
       "id": "ffmpeg-motion-director",
       "name": "ffmpeg-motion-director",
       "description": "Use on explicit request to turn still images, folders or image ZIPs into cinematic 30-second videos. Inspect images, choose among 15 FFmpeg motion effects and deliver verified ZIPs of up to five clips per batch.",
@@ -172,6 +200,33 @@
       "sha256": "a665de65100b80358e289370e8c790b749cca38350a2182364aef7837f4dc089"
     },
     {
+      "id": "motion-image",
+      "name": "motion-image",
+      "description": "Plan, animate or critique a still photograph or artwork as a short film or cinemagraph. Use for scene-specific motion, preparing an image for later animation, compositing and realism checks. Skip simple photo edits and transcoding.",
+      "entrypoint": "skills/motion-image/SKILL.md",
+      "version": "0.3.0",
+      "category": "design",
+      "tags": [
+        "cinemagraph",
+        "animation",
+        "compositing",
+        "ffmpeg",
+        "motion-design"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "visual-inspection",
+        "video-reference-access",
+        "code-execution-for-rendering",
+        "python3",
+        "ffmpeg",
+        "ffprobe",
+        "optional:image-editing"
+      ],
+      "license": "NOASSERTION",
+      "sha256": "99f4f6cc30b7aca79cdbe269a3524e08f7f7fe1dd124bacb9d1c4a02507be99f"
+    },
+    {
       "id": "universal-project-repository",
       "name": "universal-project-repository",
       "description": "Set up, resume, audit or hand off durable human–AI projects across software, fiction, comics, research, philosophy, business and mixed domains. Use for new project repositories, substantial checkpoints, canon or specification updates, repository adoption, public project entrypoints and independent review packets. Skip routine edits and one-off chats unless they affect a durable project record.",
@@ -211,6 +266,29 @@
       ],
       "license": "MIT",
       "sha256": "5398603e36d00988e63c915ddde5d7ea2c388bc51bd42fca17e5d6311528e79d"
+    },
+    {
+      "id": "writing-drift",
+      "name": "writing-drift",
+      "description": "Sáng tác, viết tiếp và biên tập văn xuôi tiếng Việt theo giọng Tâm (Nửa Người Nửa Dơi). Dùng cho truyện, tản văn, độc thoại, đối thoại, lời tác giả, yêu cầu “viết như tao”, “bớt mùi AI” trong văn chương và khi dùng Write Like Me cho văn chương. Bỏ qua chat thường, văn bản công việc, dịch sát, soát lỗi đơn thuần và yêu cầu viết theo giọng khác.",
+      "entrypoint": "skills/writing-drift/SKILL.md",
+      "version": "0.1.0",
+      "category": "writing",
+      "tags": [
+        "vietnamese",
+        "fiction",
+        "prose",
+        "creative-writing",
+        "editing",
+        "voice"
+      ],
+      "runtime_requirements": [
+        "read-markdown",
+        "vietnamese-language-capability",
+        "optional:write-like-me"
+      ],
+      "license": "NOASSERTION",
+      "sha256": "6eef36f6bbdbfc84b30d7e2d215e9cf203704f2e0d964ad1ba11f5cfce74d427"
     }
   ]
 }

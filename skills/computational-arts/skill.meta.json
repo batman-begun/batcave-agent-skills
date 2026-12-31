@@ -1,0 +1,23 @@
+{
+  "version": "0.4.0",
+  "category": "design",
+  "tags": [
+    "procedural-art",
+    "code-driven-media",
+    "image",
+    "video",
+    "visual-critique",
+    "materials",
+    "lighting"
+  ],
+  "runtime_requirements": [
+    "read-markdown",
+    "graphics-runtime-for-rendering",
+    "visual-inspection-for-quality-gate",
+    "optional:python3-cairocffi-and-native-cairo",
+    "optional:ffmpeg-and-ffprobe",
+    "optional:blender-cycles",
+    "optional:python3-numpy-pillow"
+  ],
+  "license": "MIT"
+}

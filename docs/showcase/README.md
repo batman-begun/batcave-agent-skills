@@ -4,6 +4,7 @@ See a skill's output or follow a real example of its workflow.
 
 | Example | What you can inspect |
 | --- | --- |
+| [Motion Image](motion-image/README.md) | A balcony sunrise and a café window, from still composition to animated shot. |
 | [FFmpeg Motion Director](ffmpeg-motion-director/README.md) | Six-second render, all 15 effects and the shared input image. |
 | [HanYu Visual Lab](hanyu-visual-lab/README.md) | Illustrated lesson, structured text, HTML and renderer QA. |
 | [Hallmark Web Design](hallmark-web-design/README.md) | Mobile before and after, design canon and form checks. |
